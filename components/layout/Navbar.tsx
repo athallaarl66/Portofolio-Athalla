@@ -105,13 +105,13 @@ export const Navbar = () => {
     <>
       {/* Top bar — hidden while mobile menu is open */}
       {!isMenuOpen && (
-        <nav className="fixed top-0 inset-x-0 z-50 flex justify-center px-5 md:px-8 bg-[#0E130D] border-b border-[var(--border)]">
+        <nav className="fixed top-0 inset-x-0 z-50 flex justify-center px-5 md:px-8 bg-[var(--deep)] border-b border-[var(--border)]">
           <div className="w-full max-w-[1240px] flex items-center justify-between gap-4 py-2 lg:py-3">
             {/* Logo */}
             <Link
               href="/"
               onClick={goHome}
-              className="p-1.5 rounded-full transition-colors cursor-pointer hover:bg-white/5"
+              className="grid min-h-11 min-w-11 place-items-center p-1.5 rounded-full transition-colors cursor-pointer hover:bg-white/5"
               aria-label="Home"
             >
               <img
@@ -130,7 +130,7 @@ export const Navbar = () => {
                   key={item.label}
                   href={item.to}
                   onClick={(e) => handleNavClick(e, item)}
-                  className="text-base font-normal rounded-none transition-colors duration-200 cursor-pointer nav-item-hover text-[var(--foreground)]"
+                  className="inline-flex min-h-11 items-center text-base font-normal rounded-none transition-colors duration-200 cursor-pointer nav-item-hover text-[var(--foreground)]"
                 >
                   {item.label}
                 </a>
@@ -141,7 +141,7 @@ export const Navbar = () => {
             <a
               href="#contact"
               onClick={(e) => handleNavClick(e, { label: "Contact", to: "/#contact" })}
-              className="hidden xl:flex items-center justify-center min-h-11 ml-3 px-7 rounded-lg text-base font-normal transition-colors duration-200 hire-me-hover border border-[#2E3428] text-[var(--foreground)]"
+              className="hidden xl:flex items-center justify-center min-h-11 ml-3 px-7 rounded-lg text-base font-normal transition-colors duration-200 hire-me-hover border border-[var(--border)] text-[var(--foreground)]"
             >
               Hire me
             </a>
@@ -177,7 +177,7 @@ export const Navbar = () => {
           <Link
             href="/"
             onClick={goHome}
-            className="transition-opacity cursor-pointer hover:opacity-80"
+            className="grid size-11 place-items-center transition-opacity cursor-pointer hover:opacity-80"
             aria-label="Home"
           >
             <img

@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { Card, CardContent } from "@/components/ui/card";
+import { ArrowUpRight } from "lucide-react";
 
 const GitHubCalendar = dynamic(() => import("react-github-calendar").then(mod => ({ default: mod.GitHubCalendar })), {
   ssr: false,
@@ -11,44 +11,40 @@ const GitHubCalendar = dynamic(() => import("react-github-calendar").then(mod =>
 export const GithubActivity = () => {
   const customTheme = {
     dark: [
-      "#22272b",
-      "#51443b",
-      "#876846",
-      "#ba8952",
-      "#f4b45e"
+      "#30372c",
+      "#56644a",
+      "#859875",
+      "#b3c7a1",
+      "#e2efcf"
     ],
   };
 
   return (
-    <section className="relative py-24 border-t border-[var(--border)]">
-      <div className="max-w-[1280px] w-full mx-auto px-6 md:px-10 lg:px-16">
-        <div className="flex flex-col items-center justify-center text-center mb-12">
-          <div className="section-label section-label--center mb-5">
-            Activity
+    <section className="py-16 md:py-20 border-t border-[var(--border)]">
+      <div className="page-container">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2>Days I Code.</h2>
+            <p className="mt-3 max-w-[65ch] leading-relaxed text-muted">
+              A visualization of my open-source contributions and personal project commits pulled directly from GitHub.
+            </p>
           </div>
-          <h2 className="text-[clamp(1.8rem,4vw,2.5rem)] font-black tracking-tighter text-white">
-            Days I Code.
-          </h2>
-          <p className="text-sm font-light mt-3 max-w-lg mx-auto text-muted">
-            A visualization of my open-source contributions and personal project commits pulled directly from GitHub.
-          </p>
+          <a href="https://github.com/athallaarl66" className="inline-flex min-h-11 items-center gap-2 underline underline-offset-4 hover:text-muted">
+            View GitHub profile <ArrowUpRight size={17} aria-hidden="true" />
+          </a>
         </div>
 
-        <Card className="p-6 md:p-10 rounded-2xl overflow-x-auto surface-chip">
-          <CardContent className="p-0 flex justify-start">
-            <div className="min-w-max">
-              <GitHubCalendar
-                username="athallaarl66"
-                errorMessage="GitHub activity is unavailable. Visit github.com/athallaarl66."
-                blockSize={14}
-                blockMargin={6}
-                colorScheme="dark"
-                theme={customTheme}
-                fontSize={14}
-              />
-            </div>
-          </CardContent>
-        </Card>
+        <div className="flex justify-center rounded-xl bg-[var(--surface-2)] p-4 md:p-8">
+          <GitHubCalendar
+            username="athallaarl66"
+            errorMessage="GitHub activity is unavailable. Use the GitHub link above to view my profile."
+            blockSize={14}
+            blockMargin={6}
+            colorScheme="dark"
+            theme={customTheme}
+            fontSize={14}
+          />
+        </div>
       </div>
     </section>
   );

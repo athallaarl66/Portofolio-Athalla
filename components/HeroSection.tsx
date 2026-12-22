@@ -24,12 +24,14 @@ export const HeroSection = () => {
           <div className="hero-copy z-10">
             <h1 className="cinema-title"><strong>Software</strong>{" "}<span>shaped</span>{" "}<em>by curiosity.</em></h1>
             <p className="max-w-[54ch] text-sm leading-relaxed text-[var(--foreground)] md:text-base">I build web experiences and reliable systems, from cultural education platforms to enterprise dashboards.</p>
-            <a href="#projects" className="mt-6 inline-flex min-h-11 items-center gap-2 border-b border-[var(--film-amber)] text-sm font-semibold text-[var(--film-amber)] transition-colors hover:text-[var(--foreground)]">Explore my work <ArrowDownRight className="h-4 w-4" /></a>
+            <a href="#projects" className="mt-6 inline-flex min-h-11 items-center gap-2 border-b border-current text-sm font-semibold transition-colors">Explore my work <ArrowDownRight className="h-4 w-4" /></a>
           </div>
-          <span className="hero-location">Bandung / Indonesia</span>
         </div>
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 text-sm text-muted">
-          <span>Athalla Arli / Software Engineer</span>
+        <div className="page-container flex flex-wrap items-center justify-between gap-3 py-4 text-sm text-muted">
+          <div className="flex flex-col gap-1 sm:flex-row sm:gap-6">
+            <span className="font-medium text-[var(--foreground)]">Athalla Arli / Software Engineer</span>
+            <span>Bandung / Indonesia</span>
+          </div>
           <a href="#contact" className="inline-flex min-h-11 items-center gap-2 hover:text-[var(--foreground)]">Contact <ArrowRight className="h-4 w-4" /></a>
         </div>
       </div>

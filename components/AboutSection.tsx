@@ -32,16 +32,12 @@ export const AboutSection = () => {
   ];
 
   return (
-    <section id="about" className="relative overflow-hidden py-20 md:py-28 before:pointer-events-none before:absolute before:inset-0 before:bg-[linear-gradient(115deg,rgba(112,45,53,0.14),transparent_42%,rgba(244,180,94,0.07))]">
+    <section id="about" className="relative overflow-hidden border-t border-[var(--border)] py-20 md:py-28">
       <div className="page-container relative">
-        <div className="section-label mb-10">
-          About me
-        </div>
-
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-x-20 items-start">
 
           <div className="lg:col-start-2 lg:row-start-1">
-            <h2 className="text-[clamp(2.1rem,4vw,3.75rem)] font-black tracking-[-0.02em] leading-[1.3] text-white mb-7">
+            <h2 className="font-semibold tracking-[-0.02em] leading-[1.2] mb-7 text-balance">
               From crafting UIs,
               <br />
               to building robust systems.
@@ -50,12 +46,12 @@ export const AboutSection = () => {
             <div className="space-y-4 text-[14px] md:text-[15px] leading-relaxed font-light mb-8 text-muted">
               <p>
                 I'm a Software Engineer with an Informatics degree from{" "}
-                <strong className="text-white font-medium">Telkom University</strong>. I began in frontend development during my internship at Firma Hukum Rantai Khatulistiwa and later built{" "}
-                <strong className="text-white font-medium">Diajar Aksara</strong>, a web app for learning Sundanese script, as my thesis project.
+                <strong className="text-[var(--foreground)] font-medium">Telkom University</strong>. I began in frontend development during my internship at Firma Hukum Rantai Khatulistiwa and later built{" "}
+                <strong className="text-[var(--foreground)] font-medium">Diajar Aksara</strong>, a web app for learning Sundanese script, as my thesis project.
               </p>
               <p>
                 I'm currently a Software Engineer at{" "}
-                <strong className="text-white font-medium">GITS.id</strong>, with experience building REST APIs for mobile apps, CMS platforms, and internal business tools. My work also includes background processing for large data exports and role-based access control. I enjoy turning complex workflows into reliable, practical software.
+                <strong className="text-[var(--foreground)] font-medium">GITS.id</strong>, with experience building REST APIs for mobile apps, CMS platforms, and internal business tools. My work also includes background processing for large data exports and role-based access control. I enjoy turning complex workflows into reliable, practical software.
               </p>
               <p>
                 My independent projects include an IoT asset-monitoring dashboard built with .NET and Next.js.
@@ -64,7 +60,7 @@ export const AboutSection = () => {
 
             <Button
               variant="ghost"
-              className="w-fit text-[13px] px-5 py-3 rounded-none border border-[var(--border-hover)] text-[var(--foreground)] hover:bg-[rgb(244_180_94_/_0.1)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--film-amber)]"
+              className="min-h-11 w-fit text-sm px-5 py-3 rounded-lg border border-[var(--border-hover)] text-[var(--foreground)] hover:bg-[var(--surface-1)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--film-amber)]"
               asChild
             >
               <a
@@ -79,8 +75,8 @@ export const AboutSection = () => {
             </Button>
           </div>
 
-          <div className="relative overflow-hidden rounded-xl bg-[var(--surface-1)] lg:col-start-1 lg:row-start-1">
-            <img src="/projects/propil.jpg" alt="Athalla Arli Abhinaya" className="w-full h-72 md:h-96 lg:h-[36rem] object-cover object-top" loading="lazy" />
+          <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-[var(--surface-1)] lg:aspect-auto lg:self-stretch lg:col-start-1 lg:row-start-1">
+            <img src="/projects/propil.jpg" alt="Athalla Arli Abhinaya" className="absolute inset-0 w-full h-full object-cover object-[center_38%] saturate-[.4]" loading="lazy" />
           </div>
             <div className="relative lg:col-span-2 border-t border-[var(--border)] pt-6">
               <div>
@@ -89,14 +85,14 @@ export const AboutSection = () => {
                   {highlights.map((h) => (
                     <div
                       key={h.label}
-                      className="flex items-center justify-between gap-3 py-3 border-b border-[var(--border)] last:border-0"
+                      className="flex items-center justify-between gap-3 py-3 border-b border-[var(--border)]"
                     >
                       <div className="flex items-center gap-3">
                         <div className="w-6 h-6 flex items-center justify-center flex-shrink-0 text-[var(--sage)]">
                           {h.icon}
                         </div>
                         <div>
-                          <p className="text-[13px] font-semibold text-white leading-tight">{h.label}</p>
+                          <p className="text-[13px] font-semibold leading-tight">{h.label}</p>
                           <p className="text-[11px] font-light mt-0.5 text-muted">{h.sub}</p>
                         </div>
                       </div>
