@@ -20,11 +20,11 @@ const socialLinks = [
 
 const Footer = () => {
   return (
-    <footer className="border-t border-[var(--border)] bg-[var(--surface-1)] px-6 md:px-10 lg:px-12 py-8">
+    <footer className="border-t border-[var(--border)] bg-[var(--deep)] px-6 md:px-10 lg:px-12 py-8">
       <div className="max-w-[1200px] mx-auto flex flex-col xl:flex-row items-center justify-between gap-5">
         {/* Left — name */}
         <div className="flex items-center gap-2.5">
-          <span className="text-sm font-black tracking-tight text-white">
+          <span className="text-sm font-black tracking-tight">
             Athalla Arli
           </span>
           <span className="w-px h-4 bg-white/10" />
@@ -39,7 +39,7 @@ const Footer = () => {
             <Link
               key={link.name}
               href={link.href}
-              className="inline-flex min-h-11 items-center text-sm text-muted transition-colors duration-200 hover:text-[var(--film-amber)]"
+              className="inline-flex min-h-11 min-w-11 items-center justify-center text-sm text-muted transition-colors duration-200 hover:text-[var(--foreground)]"
             >
               {link.name}
             </Link>
@@ -55,7 +55,7 @@ const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={name}
-              className="inline-flex h-11 w-11 items-center justify-center text-muted transition-colors duration-200 hover:text-[var(--film-amber)]"
+              className="inline-flex h-11 w-11 items-center justify-center text-muted transition-colors duration-200 hover:text-[var(--foreground)]"
             >
               <Icon size={18} />
             </a>
