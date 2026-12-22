@@ -58,6 +58,21 @@ export const AboutSection = () => {
               </p>
             </div>
 
+            <div className="flex flex-wrap items-center gap-3">
+            <Button
+              variant="ghost"
+              className="min-h-11 w-fit text-sm px-5 py-3 rounded-lg border border-[var(--border-hover)] text-[var(--foreground)] hover:bg-[var(--surface-1)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--film-amber)]"
+              asChild
+            >
+              <a
+                href="/projects2/CV_Athalla_Arli_Abhinaya_ENGLISH_v3.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View CV (opens in a new tab)"
+              >
+                View CV
+              </a>
+            </Button>
             <Button
               variant="ghost"
               className="min-h-11 w-fit text-sm px-5 py-3 rounded-lg border border-[var(--border-hover)] text-[var(--foreground)] hover:bg-[var(--surface-1)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--film-amber)]"
@@ -73,6 +88,7 @@ export const AboutSection = () => {
                 </svg>
               </a>
             </Button>
+            </div>
           </div>
 
           <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-[var(--surface-1)] lg:aspect-auto lg:self-stretch lg:col-start-1 lg:row-start-1">
